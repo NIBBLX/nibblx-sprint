@@ -1,7 +1,11 @@
 # NIBBLX-SPRINT v1.0.0
 
 <p align="left">
-  <img src="assets/logo_nibblx_lockup.png" alt="NIBBLX — Own Every Bit." height="52">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo_nibblx_lockup_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo_nibblx_lockup.png">
+    <img src="assets/logo_nibblx_lockup.png" alt="NIBBLX — Own Every Bit." height="52">
+  </picture>
   &nbsp;&nbsp;
   <img src="assets/logo_0xnb.png" alt="0xNB" height="44">
 </p>
