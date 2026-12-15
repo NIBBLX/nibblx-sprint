@@ -4,7 +4,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo_nibblx_lockup_dark.png">
     <source media="(prefers-color-scheme: light)" srcset="assets/logo_nibblx_lockup.png">
+    <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo_nibblx_lockup_dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo_nibblx_lockup.png">
     <img src="assets/logo_nibblx_lockup.png" alt="NIBBLX — Own Every Bit." height="52">
+  </picture>
   </picture>
   &nbsp;&nbsp;
   <img src="assets/logo_0xnb.png" alt="0xNB" height="44">
