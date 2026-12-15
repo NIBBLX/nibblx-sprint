@@ -1,0 +1,7 @@
+build/
+*.o
+*.out
+test_sprint
+test_sprint_asan
+bench_sprint
+*.nsprint
